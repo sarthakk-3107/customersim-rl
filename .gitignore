@@ -1,0 +1,15 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+data/*.jsonl
+data/*.pt
+
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+.env
